@@ -145,4 +145,5 @@ cats.onclick=e=>e.target.dataset.i&&show(+e.target.dataset.i);cats.onkeydown=e=>
 $$('[data-menu]').forEach(b=>b.onclick=()=>{stop();open=true;dl.showModal();document.documentElement.style.overflow='hidden';const n=+b.dataset.menu,all=ph()&&n==0;show(n);if(ph()){if(history.state&&history.state.m!=null)history.replaceState(null,'');step1(all?-1:n)}});dl.onclose=()=>{open=false;document.documentElement.style.overflow=''};$('#x').onclick=()=>{const d=ph()&&(history.state||{}).d;d?history.go(-d):dl.close()};
 try{boot()}catch(e){document.body.classList.add('nogl')}
 size();mark();addEventListener('resize',()=>{size();mark()});document.fonts.ready.then(mark);load(0).then(()=>Promise.all([1,2,3,4].map(load)));requestAnimationFrame(frame);
+if(location.hash=='#menu')$('header [data-menu]').click(); /* the QR code on the table opens the menu */
 </script></body></html>
